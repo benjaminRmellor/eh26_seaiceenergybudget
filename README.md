@@ -26,23 +26,28 @@ You can start with a simple structure and as you progress you can refine it to c
 
 ## Project Name
 
+(Ant)Arctic Sea Ice energy budget retrieval
+
 ## One-line Description
+
+By leveraging observational data we intend to produce a synthesis energy budget, investigating changes to the mixed layer which has implications to Arctic environment and ecosystem.
 
 ## Collaborators
 
-| Name                | Role                |
+| Name                | Role                
+
 |---------------------|---------------------|
-| Participant 1       |  |
-| Participant 2       |  |
-| Participant 3       |  |
+| Benjamin Mellor     |  |Project leader
+| Fabiana Lauro       |  |Project participant
+| Leonardo Rezza      |  |Project participant
 
 
 
 ## Planning
 
-* Initial idea: "short description"
-* Ideation Slide: Add link
-* Slack channel: eh26_proj-name
+* Initial idea: Study the sea ice energy budget starting from obsevational data. Calculate the sea ice change in volume following Heorton et al., 2025.
+* Ideation Slide: [Slide 11 of this presetation](https://docs.google.com/presentation/d/1YY_xgImTKLvuyaqI8rzRuZGNLsR4glvML9RRwLpvFmk/edit?slide=id.h404350958d9e1a8_20_3#slide=id.h404350958d9e1a8_20_3)
+* Slack channel: eh26_seaiceenergybudget
 * Final presentation: Add link
 
 ## Background
