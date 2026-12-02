@@ -8,8 +8,8 @@ By leveraging observational data we intend to produce a synthesis energy budget,
 
 ## Collaborators
 
-| Name                | Role                |                
-|---------------------|---------------------| 
+| Name                | Role                   |                
+|---------------------|---------------------   | 
 | Benjamin Mellor     |  |Project leader      |
 | Fabiana Lauro       |  |Project participant |
 | Leonardo Rezza      |  |Project participant |
