@@ -1,4 +1,5 @@
-# EarthCODE Hackathon Project Template
+## EarthCODE Hackathon Project Template
+# Arctic Sea Ice Energy Flux Retrieval
 
 Template for starting ESA EarthCODE Hackathon project repositories. 
 
@@ -32,16 +33,16 @@ You can start with a simple structure and as you progress you can refine it to c
 
 | Name                | Role                |
 |---------------------|---------------------|
-| Participant 1       |  |
-| Participant 2       |  |
-| Participant 3       |  |
+| Fabiana Lauro       |  |
+| Leonardo Razzi      |  |
+| Benjamin Mellor       |  |
 
 
 
 ## Planning
 
-* Initial idea: "short description"
-* Ideation Slide: Add link
+* Initial idea: By extracting the thermodynamic residual from an Arctic sea ice volume budget (Heorton et al., 2025), we approximate the total energy required to operate the Arctic sea ice melt and growth cycles into, and out of, the Arctic ocean mixed layer. 
+* Ideation Slide: 
 * Slack channel: eh26_proj-name
 * Final presentation: Add link
 

@@ -1,0 +1,45 @@
+# Keep package names and version constraints aligned with pixi.toml.
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python>=3.13.17,<3.14
+  - ipykernel>=6,<8
+  - jupyterlab>=4.6.4,<5
+  - jupytext>=1,<2
+  - numpy>=1.26,<3
+  - pandas>=2,<4
+  - xarray>=2025,<2027
+  - dask>=2025,<2027
+  - distributed>=2025,<2027
+  - dask-gateway>=2025,<2027
+  - geopandas>=1,<2
+  - rasterio>=1.4,<2
+  - rio-cogeo>=7,<8
+  - rioxarray>=0.19,<1
+  - pyproj>=3,<4
+  - shapely>=2,<3
+  - matplotlib-base>=3,<4
+  - cartopy>=0.25,<1
+  - scipy>=1,<2
+  - pyarrow>=18,<24
+  - netcdf4>=1,<2
+  - zarr>=3,<4
+  - fsspec>=2025,<2027
+  - s3fs>=2025,<2027
+  - pystac>=1,<2
+  - pystac-client>=0.9.1,<0.10
+  - ipywidgets>=8,<9
+  - pytest>=8,<10
+  - hvplot>=0.12.2,<0.13
+  - geoviews>=1.15.1,<2
+  - graphviz>=14.1.2,<15
+  - python-graphviz>=0.21,<1
+  - h5netcdf>=1.8.1,<2
+  - requests>=2,<3
+  - certifi>=2026.10.19
+  - ca-certificates>=2026.10.19
+  - pip>=26.2.2
+  - pip:
+      - geozarr-toolkit>=0.1.2,<0.2
+      - xstac>=1.2,<2
