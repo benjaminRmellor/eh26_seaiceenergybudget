@@ -1,0 +1,28 @@
+import xarray as xr
+import numpy as np
+
+
+# calculate lambda
+def calculate_lambda(residual, days_in_month):
+    density = 917 # kg/m³
+    latent_heat = 3.34e5 # J/kg
+    return (residual * density * latent_heat) / (days_in_month * 86400)
+
+
+# Open the netcdf and extract number of days for each month
+ds = xr.open_dataset("residuals.nc")
+residual = ds["residual"]
+days_in_month = ds["time"].dt.days_in_month
+
+# Calculate lambda
+lambda_values = calculate_lambda(residual, days_in_month)
+
+# Add lambda to the dataset????
+ds["lambda"] = lambda_values
+ds["lambda"].attrs["units"] = "W m-2"
+
+# Save result to a new file
+ds.to_netcdf("lambda_output.nc")
+
+print("Doneeeeeeeeeeeeeeeee!")
+print(ds["lambda"])
