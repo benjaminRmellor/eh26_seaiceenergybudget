@@ -1,39 +1,117 @@
-## Project Name
-
-(Ant)Arctic Sea Ice energy budget retrieval
+# (Ant)Arctic Sea Ice Energy Budget Retrieval
 
 ## One-line Description
 
-By leveraging observational data we intend to produce a synthesis energy budget, investigating changes to the mixed layer which has implications to Arctic environment and ecosystem.
+Developing an observation-based synthesis of the Arctic sea ice energy budget to investigate changes in sea ice and the ocean mixed layer, and their implications for the Arctic environment and ecosystem.
 
 ## Collaborators
 
-| Name                | Role                 |                
-|---------------------|--------------------- | 
-| Benjamin Mellor     |  Project leader      |
-| Fabiana Lauro       |  Project participant |
-| Leonardo Rezza      |  Project participant |
-
-
+| Name | Role |
+|------|------|
+| Benjamin Mellor | Team leader |
+| Fabiana Lauro | Team member |
+| Leonardo Rezza | EO Scientist |
 
 ## Planning
 
-* Initial idea: Study the sea ice energy budget starting from obsevational data. Calculate the sea ice change in volume following Heorton et al., 2025.
-* Ideation Slide: [Slide 11 of this presetation](https://docs.google.com/presentation/d/1YY_xgImTKLvuyaqI8rzRuZGNLsR4glvML9RRwLpvFmk/edit?slide=id.h404350958d9e1a8_20_3#slide=id.h404350958d9e1a8_20_3)
-* Slack channel: eh26_seaiceenergybudget
-* Final presentation: Add link
+- **Hackathon:** ESA EarthCODE Hackathon 2026
+- **Slack channel:** #eh26-seaiceenergybudget
+- **GitHub repository:** https://github.com/leorezza/eh26_seaiceenergybudget
+- **Final presentation:** To be added
 
 ## Background
 
+Sea ice plays a fundamental role in the polar climate system by regulating exchanges of heat and energy between the atmosphere and ocean.
+
+Changes in sea ice thickness, concentration, and volume influence the surface energy balance and the underlying ocean mixed layer, with potential implications for Arctic environmental conditions and ecosystems.
+
+By combining satellite observations, reanalysis products, and in-situ measurements, this project aims to investigate the processes governing sea ice energy exchanges and their relationship with changes in sea ice volume.
+
 ## Goals
+
+The main objective is to develop an observation-based synthesis of the Arctic sea ice energy budget.
+
+Specific goals include:
+
+1. Investigate changes in sea ice volume associated with thermodynamic processes.
+2. Combine observational and reanalysis datasets to estimate relevant components of the surface energy budget.
+3. Explore the relationship between sea ice changes and ocean mixed-layer temperature.
+4. Compare the results with available in-situ measurements, including ice mass balance buoys.
+5. Develop a reproducible, follow-along Jupyter notebook documenting the workflow in accordance with FAIR and Open Science principles.
 
 ## Datasets
 
-## Workflow/Roadmap
+The project will explore the following datasets and observational products:
 
-## Results/Findings
+| Dataset / Source | Variables / Information | Purpose |
+|------------------|-------------------------|---------|
+| Heorton et al. (2025) | Sea ice volume change associated with thermodynamics | Reference for sea ice volume changes |
+| ArcticSummIT (EarthCODE) | Sea ice and physical oceanography variables | Characterisation of sea ice and ocean conditions |
+| Reanalysis / Satellite observations | Net shortwave radiation, net longwave radiation, sensible and latent heat fluxes | Estimation of surface energy budget components |
+| 4DAtlantic-OHC | Mixed-layer temperature and depth | Investigation of ocean mixed-layer conditions |
+| Ice Mass Balance Buoys (Dartmouth) | In-situ sea ice measurements | Comparison with observational estimates |
+
+Dataset availability, spatial and temporal coverage, and compatibility will be assessed during the hackathon.
+
+## Workflow / Roadmap
+
+The proposed workflow consists of the following steps:
+
+### 1. Data discovery and access
+- Identify relevant datasets available through EarthCODE and other open data sources.
+- Explore spatial and temporal coverage.
+- Retrieve the required variables.
+
+### 2. Data preparation
+- Harmonise spatial and temporal resolutions where necessary.
+- Select a common study region and period.
+- Prepare datasets for comparison and analysis.
+
+### 3. Energy budget analysis
+- Investigate the main surface energy flux components:
+  - Net shortwave radiation
+  - Net longwave radiation
+  - Sensible heat flux
+  - Latent heat flux
+- Explore their relationship with thermodynamic sea ice volume changes.
+- Investigate potential connections with mixed-layer temperature.
+
+### 4. Comparison with in-situ observations
+- Explore available ice mass balance buoy measurements.
+- Compare observational estimates with in-situ measurements where feasible.
+
+### 5. Open Science and reproducibility
+- Develop a follow-along Jupyter notebook.
+- Document data sources, processing steps, and assumptions.
+- Share code and results through GitHub, following FAIR principles.
+
+## Results / Findings
+
+*To be updated during the hackathon.*
+
+Expected outputs include:
+
+- An initial observational synthesis of the Arctic sea ice energy budget.
+- Maps and/or time series of relevant energy budget components.
+- An exploration of relationships between surface energy fluxes, sea ice volume changes, and mixed-layer conditions.
+- Comparison with available in-situ measurements, where feasible.
+- A reproducible Jupyter notebook documenting the analysis.
 
 ## Lessons Learned
 
+*To be completed during and after the hackathon.*
+
+This section will document:
+- Challenges in accessing and combining heterogeneous datasets.
+- Limitations and uncertainties of the observational approach.
+- Opportunities for further scientific investigation.
+- Lessons related to reproducibility and Open Science.
+
 ## References
 
+- Heorton et al. (2025) - Sea ice thermodynamic volume changes.
+- ArcticSummIT - EarthCODE sea ice and physical oceanography datasets.
+- 4DAtlantic-OHC - Ocean heat content and mixed-layer information.
+- Dartmouth Ice Mass Balance Buoy Programme.
+
+*Additional references and dataset links will be added as the project develops.*
