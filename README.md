@@ -45,7 +45,7 @@ The project will explore the following datasets and observational products:
 
 | Dataset / Source | Variables / Information | Purpose |
 |------------------|-------------------------|---------|
-| Heorton et al. (2025) | Sea ice volume change associated with thermodynamics | Reference for sea ice volume changes |
+| Mellor et al. (2026) | Sea ice volume change associated with thermodynamics | Reference for sea ice volume changes derived from Heorton et al., (2025) methodology and Bocquet et al., (2024) SIT dataset part of SO-SIMBA |
 | ArcticSummIT (EarthCODE) | Sea ice and physical oceanography variables | Characterisation of sea ice and ocean conditions |
 | Reanalysis / Satellite observations | Net shortwave radiation, net longwave radiation, sensible and latent heat fluxes | Estimation of surface energy budget components |
 | 4DAtlantic-OHC | Mixed-layer temperature and depth | Investigation of ocean mixed-layer conditions |
@@ -109,7 +109,9 @@ This section will document:
 
 ## References
 
-- Heorton et al. (2025) - Sea ice thermodynamic volume changes.
+- Heorton, H., Tsamados, M., Landy, J. and Holland, P.R., 2025. Observationally constrained estimates of the annual Arctic sea-ice volume budget 2010–2022. Annals of Glaciology, 66, p.e9.
+- Mellor, B., Tsamados, M., Heorton, H., Holland, P.R. and Brierley, C., 2026. A sustained high growth regime after collapse of the Arctic sea ice volume feedback. Geophysical Research Letters, 53(22), p.e2026GL125585.
+- Bocquet, M., Fleury, S., Rémy, F. and Piras, F., 2024. Arctic and Antarctic sea ice thickness and volume changes from observations between 1994 and 2023. Journal of Geophysical Research: Oceans, 129(11), p.e2023JC020848.
 - ArcticSummIT - EarthCODE sea ice and physical oceanography datasets.
 - 4DAtlantic-OHC - Ocean heat content and mixed-layer information.
 - Dartmouth Ice Mass Balance Buoy Programme.
